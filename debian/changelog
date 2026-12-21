@@ -1,3 +1,9 @@
+mesa (26.1.6-1deepin3) unstable; urgency=medium
+
+  * Refresh changelog.
+
+ -- lichenggang <lichenggang@uniontech.com>  Mon, 21 Dec 2026 13:24:35 +0800
+
 mesa (26.1.6-1deepin2) unstable; urgency=medium
 
   * Convert jay C23 typed enum to packed enum for GCC 12.
